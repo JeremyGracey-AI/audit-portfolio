@@ -1,0 +1,21 @@
+# Foundry
+out/
+cache/
+broadcast/
+lib/
+
+# Node
+node_modules/
+
+# Secrets — never commit keys or env
+.env
+.env.*
+*.key
+*.pem
+keystore/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
